@@ -1,0 +1,157 @@
+body {
+    margin: 0px;
+    font-family: sans-serif;
+}
+
+.container {
+    display: flex;
+}
+
+h2 {
+    margin-left: 15px;
+    font-size: 50px;
+    color: navy;
+    font-weight: normal;
+}
+
+p {
+    font-size: 16px;
+    color:dimgray;
+    line-height: 1.8;
+}
+
+.sidebar {
+    width: 240px;
+    height: 100%;
+    background: #0066cc;
+    color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 40px 70px;
+}
+
+.logo {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.menu {
+    list-style: none;
+}
+
+.menu li {
+    margin: 30px;
+    font-size: 40px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.menu a:hover {
+    color: yellowgreen;
+}
+
+.content {
+    margin-left: 350px;
+    width: 100%;
+}
+
+.hero {
+    height: 750px;
+    background-image: url("./Images/1st\ page\ img.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-left: 0px;
+}
+
+.section {
+    padding: 60px 40px;
+    margin-left: 15px;
+}
+
+.about-content {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-content img {
+    width: 350px;
+    border-radius: 5px;
+}
+
+.btn{
+    padding: 20px;
+    font-size: medium;
+}
+
+.video-section {
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.video-section video {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-left: 15px;
+}
+
+#gallery1 img {
+    width: 180px;
+    border-radius: 5px;
+}
+
+#gallery2 img {
+    width: 320px;
+    border-radius: 5px;
+}
+
+#gallery3 img {
+    width: 230px;
+    border-radius: 5px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    margin-left: 15px;
+}
+
+input,
+textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid blue;
+}
+
+button {
+    background: #0066cc;
+    color: white;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+}
+
+.contact-container {
+    display: flex;
+    gap: 40px;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: gray;
+}
